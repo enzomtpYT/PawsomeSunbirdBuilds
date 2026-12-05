@@ -7,8 +7,8 @@
     "permissions": [
       "discord"
     ],
-    "file": "bark.js",
-    "url": "https://enzomtp.party/PawsomeSunbirdBuilds/bark.js"
+    "file": "plugins/bark/bark.js",
+    "url": "https://enzomtp.party/PawsomeSunbirdBuilds/plugins/bark/bark.js"
   },
   {
     "name": "meow",
@@ -18,7 +18,7 @@
     "permissions": [
       "discord"
     ],
-    "file": "meow.js",
-    "url": "https://enzomtp.party/PawsomeSunbirdBuilds/meow.js"
+    "file": "plugins/meow/meow.js",
+    "url": "https://enzomtp.party/PawsomeSunbirdBuilds/plugins/meow/meow.js"
   }
 ]

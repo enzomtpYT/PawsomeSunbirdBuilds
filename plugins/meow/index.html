@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>meow - PawsomeSunbird</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+  <main>
+    <a class="nav-back" href="../../">&larr; All plugins</a>
+    <header>
+      <h1>meow</h1>
+      <p>v0.1.0 &middot; by enzomtp</p>
+      <div class="badges"><span class="badge">all platforms</span><span class="badge">perm: discord</span></div>
+      <div class="actions">
+        <button class="btn primary" type="button" data-copy="https://enzomtpyt.github.io/PawsomeSunbirdBuilds/meow.js">Copy Install URL</button>
+        <a class="btn" href="../../meow.js">Download meow.js</a>
+      </div>
+      <div class="url-box"><code>https://enzomtpyt.github.io/PawsomeSunbirdBuilds/meow.js</code></div>
+    </header>
+    <article class="prose">
+<h1>meow</h1>
+<p>Adds a cat button to the message composer bar that sends a random meow (<code>meow</code>, <code>mrrp</code>, <code>nya</code>, <code>prr</code>, and 69 more variations) into the current channel.</p>
+<h2>Features</h2>
+<ul>
+<li>Adds a cat icon button to the chat composer bar (SVG on desktop, native Mana icon on mobile).</li>
+<li>Live <strong>Show meow button</strong> toggle in plugin settings (no restart needed).</li>
+<li>Sends directly into whichever channel or DM is currently open.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+<li><code>discord</code> — required to look up the active channel and send the meow message as your account.</li>
+</ul>
+<h2>Credits</h2>
+<p>Ported from PawsomeVencord (<code>Samwich</code>, <code>enzomtp</code>).</p>
+
+    </article>
+    <footer>
+      Built automatically for Sunbird (Phoenix Unlock) &middot;
+      <a href="https://github.com/enzomtpYT/PawsomeSunbirdBuilds">Repository</a> &middot;
+      <a href="https://enzomtpyt.github.io/PawsomeSunbirdBuilds/index.json">index.json</a>
+    </footer>
+  </main>
+  <script>
+document.addEventListener("click", async (event) => {
+  const btn = event.target.closest("[data-copy]");
+  if (!btn) return;
+  const text = btn.getAttribute("data-copy");
+  try {
+    await navigator.clipboard.writeText(text);
+    const prev = btn.textContent;
+    btn.textContent = "Copied!";
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  } catch {
+    prompt("Copy install URL:", text);
+  }
+});
+</script>
+</body>
+</html>

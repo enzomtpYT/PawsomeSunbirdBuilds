@@ -1,0 +1,13 @@
+[
+  {
+    "name": "meow",
+    "description": "Adds a chatbar button to meow in chat",
+    "version": "0.1.0",
+    "author": "enzomtp",
+    "permissions": [
+      "discord"
+    ],
+    "file": "meow.js",
+    "url": "https://enzomtpyt.github.io/PawsomeSunbirdBuilds/meow.js"
+  }
+]

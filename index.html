@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PawsomeSunbird Plugins</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PawsomeSunbird</h1>
+      <p>Built plugin bundles for Sunbird (Phoenix Unlock). Copy any plugin URL into <strong>Settings &rarr; Plugins &rarr; + URL</strong>.</p>
+    </header>
+    <section class="grid">
+    <article class="card">
+      <div class="card-head">
+        <h2 class="card-title"><a href="plugins/meow/">meow</a></h2>
+        <span class="meta">v0.1.0 &middot; by enzomtp</span>
+      </div>
+      <p class="desc">Adds a chatbar button to meow in chat</p>
+      <div class="badges"><span class="badge">all platforms</span><span class="badge">perm: discord</span></div>
+      <div class="actions">
+        <button class="btn primary" type="button" data-copy="https://enzomtpyt.github.io/PawsomeSunbirdBuilds/meow.js">Copy Install URL</button>
+        <a class="btn" href="plugins/meow/">README</a>
+        <a class="btn" href="meow.js">Download .js</a>
+      </div>
+    </article>
+    </section>
+    <footer>
+      Built automatically for Sunbird (Phoenix Unlock) &middot;
+      <a href="https://github.com/enzomtpYT/PawsomeSunbirdBuilds">Repository</a> &middot;
+      <a href="https://enzomtpyt.github.io/PawsomeSunbirdBuilds/index.json">index.json</a>
+    </footer>
+  </main>
+  <script>
+document.addEventListener("click", async (event) => {
+  const btn = event.target.closest("[data-copy]");
+  if (!btn) return;
+  const text = btn.getAttribute("data-copy");
+  try {
+    await navigator.clipboard.writeText(text);
+    const prev = btn.textContent;
+    btn.textContent = "Copied!";
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  } catch {
+    prompt("Copy install URL:", text);
+  }
+});
+</script>
+</body>
+</html>

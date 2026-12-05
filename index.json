@@ -1,5 +1,16 @@
 [
   {
+    "name": "bark",
+    "description": "Adds a chatbar button to bark in chat",
+    "version": "0.1.0",
+    "author": "enzomtp",
+    "permissions": [
+      "discord"
+    ],
+    "file": "bark.js",
+    "url": "https://enzomtp.party/PawsomeSunbirdBuilds/bark.js"
+  },
+  {
     "name": "meow",
     "description": "Adds a chatbar button to meow in chat",
     "version": "0.1.0",
